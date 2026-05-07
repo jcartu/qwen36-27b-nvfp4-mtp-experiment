@@ -1,3 +1,10 @@
+[![← qwen-bench hub](https://img.shields.io/badge/%E2%86%90-qwen--bench_hub-blueviolet?style=for-the-badge)](https://github.com/jcartu/qwen-bench)
+
+> Part of the [`qwen-bench`](https://github.com/jcartu/qwen-bench) ongoing benchmark series.
+> See the hub for the current SOTA leaderboard and a chronological index of all studies.
+
+---
+
 # NVFP4-MTP Experiment — Phase 5 Decision
 
 **Decision: DO NOT PROMOTE. Stay on FP8+MTP=3.**
